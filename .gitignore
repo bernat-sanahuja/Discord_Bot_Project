@@ -1,0 +1,19 @@
+# Entorno
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Datos del bot
+logs/
+peticiones_ia.json
+
+# IDs reales (en el repo va solo ids.example.py)
+ids.py
+
+# Editor
+.vscode/
+.idea/
