@@ -1,7 +1,3 @@
-# Copia este archivo como ids.py y rellena los IDs de tu servidor.
-# Con el modo desarrollador de Discord activado: clic derecho sobre el
-# servidor, rol, usuario o canal > "Copiar ID".
-
 # Servidores donde se permite el bot
 SERVER_BOTS = 100000000000000001
 SERVER_REALM = 100000000000000002
